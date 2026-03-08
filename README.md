@@ -1,2 +1,3 @@
-# about-me-_-.-.-.
-soo yeah my online name's sunny '_'    I'm mostly around crk area in pt!     c+h and int freely!! but w2i when afk and when there's "dniuf/p" in my name please dniuf/p!! anyways that's it , byee and don't go bald friend 👁️👄👁️
+# ｓｏｍｅ ｃｏｎｆｕｓｉｎｇ ｓｔｕｆｆ
+𝒊𝒇 𝒖𝒓 𝒘𝒂𝒊𝒕𝒊𝒏𝒈 𝒇𝒐𝒓 𝒕𝒉𝒆 𝒘𝒂𝒊𝒕𝒆𝒓 𝒕𝒉𝒆𝒏 𝒖𝒉𝒉 𝒕𝒉𝒆𝒏 𝒚𝒐𝒖𝒓 𝒕𝒉𝒆 𝒘𝒂𝒊𝒕𝒆𝒓 𝒂𝒏𝒅 𝒕𝒉𝒆 𝒘𝒂𝒊𝒕𝒆𝒓'𝒔 𝒘𝒂𝒊𝒕𝒊𝒏𝒈 𝒇𝒐𝒓 𝒖
+𝒊𝒇 𝟐 𝒎𝒊𝒏𝒅 𝒓𝒆𝒂𝒅𝒆𝒓𝒔 𝒓 𝒓𝒆𝒂𝒅𝒊𝒏𝒈 𝒆𝒂𝒄𝒉𝒐𝒕𝒉𝒆𝒓𝒔'𝒔 𝒎𝒊𝒏𝒅𝒔 𝒕𝒉𝒆𝒏 𝒘𝒉𝒐'𝒔 𝒓𝒆𝒂𝒅𝒊𝒏𝒈 𝒘𝒉𝒐'𝒔
